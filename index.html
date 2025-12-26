@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Game</title>
+    <link href="stylesheet.css" rel="stylesheet">
+</head>
+<body>
+    <h1>QUIZ APP</h1>
+    <form id="form-control">
+        <h2>Multiple choice Questions</h2>
+
+        <div id="question">
+            <p>1. What is the capital of France?</p>
+            <label><input type="radio" name="q1" value="London">London</label><br>
+            <label><input type="radio" name="q1" value="Berlin">Berlin</label><br>
+            <label><input type="radio" name="q1" value="Paris">Paris</label><br>
+            <label><input type="radio" name="q1" value="Germany">Germany</label><br>
+            <div id="result"></div><br><br>
+        </div>
+
+        <div id="question">
+            <p>
+                2. What programming language is used in scripting this
+                webpage ?           
+            </p>
+            <label><input type="radio" name="q2" value="Java">Java</label><br>
+            <label><input type="radio" name="q2" value="C#">C#</label><br>
+            <label><input type="radio" name="q2" value="JavaScript">JavaScript</label><br>
+            <label><input type="radio" name="q2" value="PHP">PHP</label><br>
+            <div id='result'></div><br><br>
+        </div>
+
+        <div id="question">
+            <p>3. What is the largest ocean in the world ?</p>
+            <label><input type="radio" name="q3" value="Pacific Ocean">Pacific Ocean</label><br>
+            <label><input type="radio" name="q3" value="Atlantic Ocean">Atlantic Ocean</label><br>
+            <label><input type="radio" name="q3" value="Indian Ocean">Indian Ocean</label><br>
+            <label><input type="radio" name="q3" value="Arctic Ocean">Arctic Ocean</label><br>
+            <div id='result'></div><br><br>
+        </div>
+        <button type="submit">SUBMIT</button> 
+    </form>
+    <script src="script.js"></script>
+</body>
+</html>
